@@ -1,4 +1,9 @@
-# arcanist.sh package registry
+<a href="https://registry.arcanist.sh">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+    <img src=".github/assets/banner-light.png" alt="arcanist.sh registry: Haskell packages, signed and checked. A package registry plain cabal already reads.">
+  </picture>
+</a>
 
 A Haskell package registry for the arcanist.sh ecosystem (hx + bhc). It runs
 on Cloudflare Workers, with D1 for metadata and R2 for blobs.
@@ -16,6 +21,8 @@ on Cloudflare Workers, with D1 for metadata and R2 for blobs.
   package and version with its README, dependencies, versions, files and bhc
   verification results. Every page links to its JSON equivalent.
 - Design and rationale: [`docs/DESIGN.md`](docs/DESIGN.md).
+
+<table><tr><td width="50%"><a href="https://registry.arcanist.sh"><img src=".github/assets/registry-home.png" alt="The registry home page at registry.arcanist.sh: search, counts of packages, versions and bhc-verified versions, and recently published packages."></a></td><td width="50%"><a href="https://registry.arcanist.sh/package/arcanist-hello"><img src=".github/assets/registry-package.png" alt="A package page on the registry: arcanist-hello 0.1.0.0, marked bhc-verified, with the build-depends line, the hx commands to add it, and its details."></a></td></tr></table>
 
 Status: **live at [registry.arcanist.sh](https://registry.arcanist.sh)** (preview;
 publishing accounts by invitation). It also runs locally (`wrangler dev --local`,
